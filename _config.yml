@@ -60,6 +60,10 @@ collections:
     permalink: /podcast/:name/
 
 defaults:
+  - scope:
+      path: "bears/index.html"
+    values:
+      sitemap: false
   # The abstract page is the sitemap record; its sibling PDF remains linked and crawlable.
   - scope:
       path: "research/resource-ratio-calibration/resource-ratio-calibration-preprint.pdf"
